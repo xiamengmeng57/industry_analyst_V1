@@ -2,7 +2,7 @@
 
 多Agent协作的智能行业分析系统，支持微信公众号实时数据爬取，通过优化设计最大化节省token使用。
 
-## ✨ 核心特性
+## 核心特性
 
 - **5个专业Agent协作**：从需求分析到报告生成的完整流程
 - **交互式工作流**：Planner生成计划后用户可确认/修改，Researcher生成检索策略后用户可确认/修改
@@ -49,7 +49,7 @@
 4. **流式处理**: 支持流式输出减少内存占用
 5. **智能缓存**: 复用中间结果
 
-### 交互式工作流 🆕
+### 交互式工作流 
 
 系统支持灵活的交互式确认机制，让用户可以在关键节点介入：
 
@@ -216,7 +216,7 @@ print(result["report"])
 
 ### 5. 使用示例
 
-#### 示例 1：基础分析（交互式，默认） 🆕
+#### 示例 1：基础分析（交互式，默认） 
 
 ```bash
 ./run.sh -q "分析人工智能在医疗领域的应用现状"
@@ -224,14 +224,14 @@ print(result["report"])
 # 用户可以选择：1) 确认继续 2) 修改 3) 取消
 ```
 
-#### 示例 2：完全自动执行（无交互） 🆕
+#### 示例 2：完全自动执行（无交互） 
 
 ```bash
 ./run.sh -q "新能源汽车市场分析" --no-interactive
 # 完全自动执行，不等待用户确认，适合脚本调用
 ```
 
-#### 示例 3：仅确认计划，自动执行检索 🆕
+#### 示例 3：仅确认计划，自动执行检索 
 
 ```bash
 ./run.sh -q "AI芯片行业分析" --no-search-confirm
@@ -276,7 +276,7 @@ print(result["report"])
 
 ### 6. Python 代码调用
 
-#### 基础使用（交互式，默认） 🆕
+#### 基础使用（交互式，默认） 
 
 ```python
 from main import IndustryAnalyst
@@ -287,7 +287,7 @@ result = analyst.analyze("分析2026年AI大模型产业趋势")
 print(result["report"])
 ```
 
-#### 自动执行（禁用交互） 🆕
+#### 自动执行（禁用交互） 
 
 ```python
 from main import IndustryAnalyst
@@ -362,11 +362,11 @@ print(result2["report"])
 
 ### 支持的功能
 
-- ✅ 公众号搜索（模糊匹配）
-- ✅ 文章列表获取（分页支持）
-- ✅ 关键词过滤（标题+摘要）
-- ✅ 日期范围过滤
-- ✅ 自动格式化为研究数据
+- 公众号搜索（模糊匹配）
+- 文章列表获取（分页支持）
+- 关键词过滤（标题+摘要）
+- 日期范围过滤
+- 自动格式化为研究数据
 
 ### 常用公众号
 
@@ -535,10 +535,10 @@ cp .env.example .env
 # 基础分析（交互式，默认）
 ./run.sh -q "分析AI芯片行业"
 
-# 完全自动执行（无交互）🆕
+# 完全自动执行（无交互）
 ./run.sh -q "分析AI芯片行业" --no-interactive
 
-# 仅确认计划，自动检索 🆕
+# 仅确认计划，自动检索 
 ./run.sh -q "分析AI芯片行业" --no-search-confirm
 
 # 深度分析（含公众号，交互式）
@@ -570,7 +570,7 @@ analyst = IndustryAnalyst()
 result = analyst.analyze("你的查询")
 print(result["report"])
 
-# 自动执行（无交互）🆕
+# 自动执行（无交互）
 result = analyst.analyze(
     query="你的查询",
     interactive_plan=False,
@@ -594,7 +594,7 @@ result = analyst.analyze(
 )
 ```
 
-## Zep Cloud 知识图谱 🆕
+## Zep Cloud 知识图谱 
 
 使用 [Zep Cloud](https://www.getzep.com/) 进行知识图谱的持久化存储和管理：
 
